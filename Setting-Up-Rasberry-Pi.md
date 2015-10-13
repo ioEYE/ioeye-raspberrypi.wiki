@@ -43,14 +43,14 @@ Alternatively wireless connection via Wi-Fi is possible using a USB Wi-Fi adapte
 
 # DOWNLOAD
 
-Using a computer with an SD card reader, visit the Downloads page.
+Using a computer with an SD card reader, visit the [downloads](http://www.raspberrypi.org/downloads/) page.
 Click on the Download ZIP button under ‘NOOBS (offline and network install)’, and select a folder to save it to.
 Extract the files from the zip.
 
 # FORMAT YOUR SD CARD
 
 It is best to format your SD card before copying the NOOBS files onto it. To do this:
-Visit the SD Association’s website and download SD Formatter 4.0 for either Windows or Mac.
+Visit the [SD Association's website](http://www.sdcard.org/) and download [SD Formatter 4.0](https://www.sdcard.org/downloads/formatter_4)for either Windows or Mac.
 Follow the instructions to install the software.
 Insert your SD card into the computer or laptop’s SD card reader and make a note of the drive letter allocated to it, e.g. G:/
 In SD Formatter, select the drive letter for your SD card and format it.
