@@ -74,16 +74,16 @@ To load the graphical user interface type  startx.
 
 # SETTING UP WATCHDOG
 
-'1. $ sudo modprobe bcm2708_wdog
-1. $ echo "bcm2708_wdog" | sudo tee -a /etc/modules
-1. $ sudo apt-get install watchdog
-1. $ sudo update-rc.d watchdog defaults
-1. Configure the watchdog daemon. Open /etc/watchdog.conf:
-1. $ sudo nano /etc/watchdog.conf
-1. Uncomment the line that starts with #watchdog-device by removing the hash (#) to enable the watchdog daemon to use the watchdog device.
-1. Uncomment the line that says #max-load-1 = 24 by removing the hash symbol to reboot the device if the load goes over 24 over 1 minute. A load of 25 of one minute means that you would have needed 25 Raspberry Pis to complete that task in 1 minute. You may tweak this value to your liking.
-1. Start the watchdog daemon
-1. $ sudo /etc/init.d/watchdog start'
+`1. $ sudo modprobe bcm2708_wdog`
+`2. $ echo "bcm2708_wdog" | sudo tee -a /etc/modules`
+`3. $ sudo apt-get install watchdog`
+`4. $ sudo update-rc.d watchdog defaults`
+`5. Configure the watchdog daemon. Open /etc/watchdog.conf:`
+   `$ sudo nano /etc/watchdog.conf`
+`6. Uncomment the line that starts with **#watchdog-device** by removing the hash (#) to enable the watchdog daemon to use the watchdog device.`
+`7. Uncomment the line that says **#max-load-1 = 24** by removing the hash symbol to reboot the device if the load goes over 24 over 1 minute. A load of 25 of one minute means that you would have needed 25 Raspberry Pis to complete that task in 1 minute. You may tweak this value to your liking.`
+`8. Start the watchdog daemon`
+   `$ sudo /etc/init.d/watchdog start`
 
 # SETUP LOGROTATE
 
