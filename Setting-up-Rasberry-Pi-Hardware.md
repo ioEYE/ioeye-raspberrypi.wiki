@@ -98,8 +98,8 @@ To load the graphical user interface type  startx.
 2. Change weekly to daily and rotate 4 to rotate 7. This means use a new log file every day and 7 days’ worth of logging would be kept.
 3. Restart the system
 
-SETUP NTP
-==========
+SETUP NTP CLIENT
+================
 
 
 # CONFIGURING IOEYE
