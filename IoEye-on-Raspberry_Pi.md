@@ -75,7 +75,7 @@ Identify that line.
    **sudo apt-get update**      
    **sudo apt-get -y install git**       
    **git clone git@github.com:ioEYE/ioeye-raspberrypi.git**        
-   **cd ioeye-raspberrypi*         
+   **cd ioeye-raspberrypi**         
    **ls -lrth ioeye_pi_***
 
    The last command would display the latest binary to be installed.      
