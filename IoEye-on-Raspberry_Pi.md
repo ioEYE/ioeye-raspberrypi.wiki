@@ -100,6 +100,13 @@ Identify that line.
    **sh setup.sh ioeye_pi_11.9.0_11.9.0**       
    **sudo reboot**
 
+3.
+Upon reboot, run
+
+   **tail -f /home/sensegrow/instamsg.log**   
+
+   Running logs should be seen by the use of tail command.
+
 
 ## Post-Steps
 
