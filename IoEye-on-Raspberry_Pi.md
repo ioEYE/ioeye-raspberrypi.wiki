@@ -120,8 +120,8 @@ Once the device comes online, fill in the following parameters, and restart when
 
    This specifies the baud-rate etc. of serial-port, over which all communication will occur.
 
-   The format is ::
-   <baud>,<parity>,<odd-parity>,<chars>,<blocking>,<two-stop-bits>,<hw-control>
+   The format is ::   
+   baud,parity,odd-parity,chars,blocking,two-stop-bits,hw-control   
 
    For example, some value-examples ::
 
