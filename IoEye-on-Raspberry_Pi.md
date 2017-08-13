@@ -1,4 +1,4 @@
-## Pre-Setups
+## Prerequisites
 
    A raspberry-pi-unit, with an appropriate linux-based OS installed.   
    Raspbian (https://www.raspberrypi.org/downloads/raspbian/) is the de-facto choice of OS.
