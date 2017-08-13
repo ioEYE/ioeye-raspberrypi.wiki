@@ -1,5 +1,3 @@
-# Setting up ioeye-client on Raspberry-Pi
-
 ## Preparing USB-port for serial-communication via RS232
 
 1. Initially, ensure that the energy-meter USB is not attached.
