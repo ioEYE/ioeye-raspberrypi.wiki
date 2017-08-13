@@ -7,7 +7,9 @@ Then attach the energy-meter USB, and immediately run the following command :
 
    **dmesg**
 
-   In it, somewhere in the last 10 lines, there would be a line saying something like “pl2303 converter now attached to /dev/ttyUSB1”.
+   In it, somewhere in the last 10 lines, there would be a line saying something like 
+
+   _pl2303 converter now attached to /dev/ttyUSB1_
 
    The converter can be anything (not necessarily pl2303).
    The USB-path can be anything of the form /dev/ttyUSBn, where “n” can be any number.
