@@ -21,9 +21,9 @@ Then attach the energy-meter USB, and immediately run the following command :
 
    Let the output be ::
 
-   _Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub_
-   _Bus 001 Device 010: ID 0403:6001 FTDI FT232 USB-Serial (UART) IC_
-   _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_
+   _Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub_     
+   _Bus 001 Device 010: ID 0403:6001 FTDI FT232 USB-Serial (UART) IC_       
+   _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_       
 
 
 3. Also, let the USB identifier be /dev/ttyUSB1 (as determined from step 0 from dmesg output) ::
@@ -42,11 +42,11 @@ So, run the following ::
 
    Let the output be ::
 
-   _Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub_
-   _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_
+   _Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub_       
+   _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_       
 
 
-5. There must be a difference of exactly one line in the outputs of 1) and 3).
+5. There must be a difference of exactly one line in the outputs of 2. and 4.
 Identify that line.
 
    In the above case, the differentiating-line is ::
@@ -56,8 +56,8 @@ Identify that line.
 
 6. Run the following commands ::
 
-   **sudo touch /etc/udev/rules.d/99-usb-serial.rules**
-   **sudo chmod 777 /etc/udev/rules.d/99-usb-serial.rules**
+   **sudo touch /etc/udev/rules.d/99-usb-serial.rules**      
+   **sudo chmod 777 /etc/udev/rules.d/99-usb-serial.rules**      
 
 
 7. Add the following line in the file /etc/udev/rules.d/99-usb-serial.rules
