@@ -143,7 +143,7 @@ Once the device comes online, fill in the following parameters, and restart when
    * If the end-device works over Modbus-TCP, leave the field empty.        
    * If the end-device works over a protocol that responds via a delimiter, fill in the decimal-value of the
 delimiter-value. For example, if the command-response is of the type 01020D0A, this
-field should be set to **10** (decimal equivalent of 0A)..
+field should be set to **10** (decimal equivalent of 0A).
 
 
    Do **Restart Client**
