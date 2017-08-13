@@ -68,3 +68,22 @@ Identify that line.
 8. Reboot the machine
 
 
+## Installing the binary
+
+1. Run the following commands
+ 
+   **sudo apt-get update**
+   **sudo apt-get -y install git*
+   **git clone git@github.com:ioEYE/ioeye-raspberrypi.git**
+   **cd ioeye-raspberrypi*
+   **ls -lrth ioeye_pi_***
+
+   The last command would display the latest binary to be installed.      
+   At the time of writing this, the file name is **ioeye_pi_11.9.0_11.9.0**
+
+2. Finally, run the following commands ::
+
+   **sh setup.sh ioeye_pi_11.9.0_11.9.0**
+   **sudo reboot**
+
+
