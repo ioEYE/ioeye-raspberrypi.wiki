@@ -89,7 +89,7 @@ Identify that line.
 
 ## Post-Steps
 
-Once the device comes online, fill in the following parameters on InstaMsg-Config-UI (if present), and restart whenever mentioned
+Once the device comes online, fill in the following parameters, and restart whenever mentioned
 
 
 1. **NUM_PORTS_IN_USE**
