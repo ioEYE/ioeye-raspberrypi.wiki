@@ -1,3 +1,17 @@
+## Provisioning Details
+
+* **Provisioning-Id** 
+ 
+  MAC-Address of interface **eth0** in small-letters, as displayed by running the command **ifconfig** on the raspberry-pi-unit.
+
+* **Provisioning-Activation-Key**
+
+  **test**
+
+* **Provisioning via SMS**
+
+  Not required
+
 ## Preparing USB-port for serial-communication via RS232 on raspberry-pi-unit
 
 1. Initially, ensure that the energy-meter USB is not attached.
