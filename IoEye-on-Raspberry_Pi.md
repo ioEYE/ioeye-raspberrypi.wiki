@@ -2,7 +2,7 @@
 
 ## Preparing USB-port for serial-communication via RS232
 
-1.
+1.    
 Initially, ensure that the energy-meter USB is not attached.
 Then attach the energy-meter USB, and immediately run the following command :
 
