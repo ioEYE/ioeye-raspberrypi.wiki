@@ -95,7 +95,6 @@ Once the device comes online, fill in the following parameters, and restart when
 1. **NUM_PORTS_IN_USE**
 
    Initially **0**    
-
    Change it to **1**
 
    Do **Restart Client**
