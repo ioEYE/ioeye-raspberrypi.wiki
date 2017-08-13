@@ -89,8 +89,65 @@ Identify that line.
 
 ## Post-Steps
 
-Following configurations need to be done at runtime 
+Once the device comes online, fill in the following parameters on InstaMsg-Config-UI (if present), and restart whenever mentioned
 
-1. 
+
+1. **NUM_PORTS_IN_USE**
+
+   Initially **0**    
+
+   Change it to **1**
+
+   Do **Restart Client**
+
+
+2. **PORT_1_TYPE**
+
+   Initially empty.
+
+   * If the device connected works over Modbus-RTU, leave the field empty.     
+   * If the device connected works over Modbus-TCP, fill **wifi** in this field.        
+   * If the device connected works over a protocol that responds via a delimiter, leave the field empty.
+
+3. **PORT_1_COMMANDS**
+
+   Initially empty.    
+   Fill in comma-separated stringified-hex commands to be fired on serial-port.
+
+
+4. **PORT_1_SERIAL_PARAMS**
+
+   Initially empty.
+
+   This specifies the baud-rate etc. of serial-port, over which all communication will occur.
+
+   The format is ::
+   <baud>,<parity>,<odd-parity>,<chars>,<blocking>,<two-stop-bits>,<hw-control>
+
+   For example, some value-examples ::
+
+   9600 baud,   8 bit, no-parity,   1 stop-bit    =>    **9600,0,0,8,1,0,0**
+   115200 baud, 7 bit, even-parity, 2 stop-bits   =>    **115200,1,0,7,1,1,0**
+   384000 baud, 8 bit, odd-parity,  1 stop-bit    =>    **384000,1,1,8,1,0,0**
+
+
+   * If the device connected works over Modbus-RTU, fill the field as described above.     
+   * If the device connected works over Modbus-TCP, leave the field empty.        
+   * If the device connected works over a protocol that responds via a delimiter, fill the field as described above.
+
+
+5. **PORT_1_SERIAL_DELIMITER**
+
+   Initially empty.
+
+   * If the device connected works over Modbus-RTU, leave the field empty.     
+   * If the device connected works over Modbus-TCP, leave the field empty.        
+   * If the device connected works over a protocol that responds via a delimiter, fill in the decimal-value of the
+delimiter-value. For example, if the command-response is of the type 01020D0A, this
+field should be set to **10** (decimal equivalent of 0A)..
+
+
+   Do **Restart Client**
+
 
 
