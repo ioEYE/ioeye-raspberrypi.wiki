@@ -3,9 +3,9 @@
 ## Preparing USB-port for serial-communication via RS232
 
 1. Initially, ensure that the energy-meter USB is not attached.
-Then attach the energy-meter USB, and immediately run the following command :
+Then attach the energy-meter USB, and immediately run the following command :   
 
-dmesg
+   dmesg
 
 In it, somewhere in the last 10 lines, there would be a line saying something like “pl2303 converter now attached to /dev/ttyUSB1”.
 
