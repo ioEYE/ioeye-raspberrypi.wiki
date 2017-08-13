@@ -83,7 +83,7 @@ Identify that line.
 
 2. Finally, run the following commands ::
 
-   **sh setup.sh ioeye_pi_11.9.0_11.9.0**
+   **sh setup.sh ioeye_pi_11.9.0_11.9.0**       
    **sudo reboot**
 
 
