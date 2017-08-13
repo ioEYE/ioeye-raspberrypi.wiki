@@ -26,7 +26,7 @@ Then attach the energy-meter USB, and immediately run the following command :
    _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_       
 
 
-3. Also, let the USB identifier be /dev/ttyUSB1 (as determined from step 0 from dmesg output) ::
+3. Also, let the USB identifier be /dev/ttyUSB1 (as determined from step 1 from dmesg output) ::
 So, run the following ::
 
    **udevadm info -a -n /dev/ttyUSB1 | grep '{serial}' | head -n1**
