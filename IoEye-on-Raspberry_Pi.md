@@ -121,13 +121,13 @@ Once the device comes online, fill in the following parameters, and restart when
    This specifies the baud-rate etc. of serial-port, over which all communication will occur.
 
    The format is ::   
-   baud,parity,odd-parity,chars,blocking,two-stop-bits,hw-control   
+   **baud,parity,odd-parity,chars,blocking,two-stop-bits,hw-control**
 
    For example, some value-examples ::
 
-   9600 baud,   8 bit, no-parity,   1 stop-bit    =>    **9600,0,0,8,1,0,0**
-   115200 baud, 7 bit, even-parity, 2 stop-bits   =>    **115200,1,0,7,1,1,0**
-   384000 baud, 8 bit, odd-parity,  1 stop-bit    =>    **384000,1,1,8,1,0,0**
+   9600 baud,   8 bit, no-parity,   1 stop-bit    =>    **9600,0,0,8,1,0,0**            
+   115200 baud, 7 bit, even-parity, 2 stop-bits   =>    **115200,1,0,7,1,1,0**            
+   384000 baud, 8 bit, odd-parity,  1 stop-bit    =>    **384000,1,1,8,1,0,0**                    
 
 
    * If the end-device works over Modbus-RTU, fill the field as described above.     
