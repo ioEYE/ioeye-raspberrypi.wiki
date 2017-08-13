@@ -9,7 +9,7 @@ Then attach the energy-meter USB, and immediately run the following command :
 
    In it, somewhere in the last 10 lines, there would be a line saying something like 
 
-   _pl2303 converter now attached to /dev/ttyUSB1_
+   **pl2303 converter now attached to /dev/ttyUSB1**
 
    The converter can be anything (not necessarily pl2303).
    The USB-path can be anything of the form /dev/ttyUSBn, where “n” can be any number.
@@ -21,9 +21,9 @@ Then attach the energy-meter USB, and immediately run the following command :
 
    Let the output be ::
 
-   _Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub_     
-   _Bus 001 Device 010: ID 0403:6001 FTDI FT232 USB-Serial (UART) IC_       
-   _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_       
+   **Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub**
+   **Bus 001 Device 010: ID 0403:6001 FTDI FT232 USB-Serial (UART) IC**
+   **Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link**       
 
 
 3. Also, let the USB identifier be /dev/ttyUSB1 (as determined from step 1 from dmesg output) ::
@@ -33,7 +33,7 @@ So, run the following ::
 
    Let the output be
 
-   _ATTRS{serial}=="A6008isP"_
+   **ATTRS{serial}=="A6008isP"**
 
 
 4. Run the following command, with the the energy-meter USB removed ::
@@ -42,8 +42,8 @@ So, run the following ::
 
    Let the output be ::
 
-   _Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub_       
-   _Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link_       
+   **Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub**     
+   **Bus 001 Device 005: ID 0402:5632 ALi Corp. USB 2.0 Host-to-Host Link**      
 
 
 5. There must be a difference of exactly one line in the outputs of 2. and 4.
@@ -51,7 +51,7 @@ Identify that line.
 
    In the above case, the differentiating-line is ::
 
-   _Bus 001 Device 010: ID 0403:6001 FTDI FT232 USB-Serial (UART) IC**_
+   **Bus 001 Device 010: ID 0403:6001 FTDI FT232 USB-Serial (UART) IC**
 
 
 6. Run the following commands ::
