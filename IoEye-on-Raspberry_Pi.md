@@ -1,4 +1,4 @@
-## Preparing USB-port for serial-communication via RS232
+## Preparing USB-port for serial-communication via RS232 on raspberry-pi-unit
 
 1. Initially, ensure that the energy-meter USB is not attached.
 Then attach the energy-meter USB, and immediately run the following command :   
@@ -68,7 +68,7 @@ Identify that line.
 8. Reboot the machine
 
 
-## Installing the binary
+## Installing the binary on raspberry-pi-unit
 
 1. Run the following commands
  
