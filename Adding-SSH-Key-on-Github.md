@@ -15,4 +15,4 @@
 
 5. Copy the entire content.
 
-6. Login into your github-account, and go to **Settings => SSH and GPG keys => New SSH Key**, and add the copied content (of step 5.) there.
+6. Login into your github-account, and go to **Settings** => **SSH and GPG keys** => **New SSH Key**, and add the copied content (of step 5.) there.
