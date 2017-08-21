@@ -79,7 +79,7 @@ Identify that line.
 
 7. Add the following line in the file /etc/udev/rules.d/99-usb-serial.rules. Make sure this text is written in a single line only.
 
-   **SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A6008isP", SYMLINK+="ttyUSB0"**
+   **SUBSYSTEM=="tty", ATTRS{idVendor}=="0403",ATTRS{idProduct}=="6001",ATTRS{serial}=="A6008isP",SYMLINK+="ttyUSB0"**
 
    The values for the bolded-variables, will be as per the outputs in the previous commands.
 
