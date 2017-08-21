@@ -93,7 +93,10 @@ Identify that line.
  
    **sudo apt-get update**      
    **sudo apt-get -y install git**       
-   **git clone git@github.com:ioEYE/ioeye-raspberrypi.git**        
+   **git clone git@github.com:ioEYE/ioeye-raspberrypi.git**
+
+   _At this point, if a permission-denied error is obtained, add the system ssh-key on github, as per [this](https://github.com/ioEYE/ioeye-docs/wiki/Adding-SSH-Key-on-Github).
+        
    **cd ioeye-raspberrypi**         
    **ls -lrth ioeye_pi_***
 
